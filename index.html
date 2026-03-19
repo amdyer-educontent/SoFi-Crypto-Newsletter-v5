@@ -1,0 +1,528 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <meta http-equiv="X-UA-Compatible" content="IE=edge"/>
+  <title>SoFi Crypto Field Guide — March 18, 2026</title>
+  <style>
+    @import url('https://fonts.cdnfonts.com/css/tt-norms-pro');
+
+    body, table, td, p, a, li, blockquote {
+      -webkit-text-size-adjust: 100%;
+      -ms-text-size-adjust: 100%;
+    }
+    table, td { mso-table-lspace: 0pt; mso-table-rspace: 0pt; }
+    img { -ms-interpolation-mode: bicubic; border: 0; outline: none; text-decoration: none; }
+
+    body {
+      margin: 0;
+      padding: 0;
+      background-color: #141130;
+      font-family: 'TT Norms Pro', 'TT Norms', Arial, Helvetica, sans-serif;
+    }
+
+    /* Larsseit Extra Bold fallback stack for headlines */
+    .font-display {
+      font-family: 'Larsseit', 'TT Norms Pro', 'Arial Black', Arial, sans-serif;
+      font-weight: 900;
+    }
+    .font-body {
+      font-family: 'TT Norms Pro', 'TT Norms', Arial, Helvetica, sans-serif;
+    }
+
+    @media only screen and (max-width: 600px) {
+      .email-body { width: 100% !important; }
+      .mobile-pad { padding-left: 20px !important; padding-right: 20px !important; }
+      .hero-headline { font-size: 28px !important; line-height: 34px !important; }
+      .module-headline { font-size: 19px !important; line-height: 26px !important; }
+      .big-number { font-size: 52px !important; }
+      .ticker-table td { font-size: 12px !important; padding: 9px 8px !important; }
+    }
+  </style>
+</head>
+<body style="margin:0;padding:0;background-color:#141130;">
+
+<table width="100%" cellpadding="0" cellspacing="0" border="0" style="background-color:#141130;">
+  <tr>
+    <td align="center" style="padding:24px 0 48px 0;">
+
+      <table class="email-body" width="600" cellpadding="0" cellspacing="0" border="0"
+        style="background-color:#201747;border-radius:12px;overflow:hidden;max-width:600px;">
+
+        <!-- ============================================================ -->
+        <!-- HEADER -->
+        <!-- ============================================================ -->
+        <tr>
+          <td style="background-color:#201747;padding:0;">
+            <!-- Ink-blue top accent bar -->
+            <table width="100%" cellpadding="0" cellspacing="0" border="0">
+              <tr>
+                <td style="background-color:#00A2C7;height:5px;font-size:0;line-height:0;">&nbsp;</td>
+              </tr>
+            </table>
+            <table width="100%" cellpadding="0" cellspacing="0" border="0">
+              <tr>
+                <td style="padding:32px 40px 28px 40px;">
+                  <!-- Masthead -->
+                  <table width="100%" cellpadding="0" cellspacing="0" border="0">
+                    <tr>
+                      <td>
+                        <p class="font-body" style="margin:0 0 8px 0;font-family:'TT Norms Pro','TT Norms',Arial,sans-serif;font-size:10px;font-weight:700;letter-spacing:3.5px;color:#00A2C7;text-transform:uppercase;">SoFi Crypto</p>
+                        <p class="hero-headline font-display" style="margin:0;font-family:'Larsseit','TT Norms Pro','Arial Black',Arial,sans-serif;font-size:40px;font-weight:900;line-height:44px;color:#F9F6EE;letter-spacing:-0.5px;">The Field Guide</p>
+                        <table width="100%" cellpadding="0" cellspacing="0" border="0" style="margin-top:14px;">
+                          <tr>
+                            <td style="border-top:1px solid #330072;padding-top:14px;">
+                              <p class="font-body" style="margin:0;font-family:'TT Norms Pro','TT Norms',Arial,sans-serif;font-size:12px;color:#AB989D;letter-spacing:0.3px;">Your weekly field guide to crypto ownership, long-term investing, and the future of finance &nbsp;&nbsp;·&nbsp;&nbsp; March 18, 2026</p>
+                            </td>
+                          </tr>
+                        </table>
+                      </td>
+                      <td width="56" align="right" valign="top" style="padding-top:4px;">
+                        <!-- Stacked dot motif -->
+                        <table cellpadding="0" cellspacing="0" border="0">
+                          <tr><td style="padding-bottom:6px;">
+                            <div style="width:44px;height:44px;background-color:#00A2C7;border-radius:50%;"></div>
+                          </td></tr>
+                          <tr><td>
+                            <div style="width:44px;height:44px;background-color:#330072;border-radius:50%;"></div>
+                          </td></tr>
+                        </table>
+                      </td>
+                    </tr>
+                  </table>
+                </td>
+              </tr>
+            </table>
+          </td>
+        </tr>
+
+        <!-- Greeting bar -->
+        <tr>
+          <td style="background-color:#330072;padding:14px 40px;">
+            <p class="font-body" style="margin:0;font-family:'TT Norms Pro','TT Norms',Arial,sans-serif;font-size:14px;color:#F9F6EE;letter-spacing:0.2px;">Hey, {{${first_name}}} — here's what moved crypto this week, and what it means for you.</p>
+          </td>
+        </tr>
+
+        <!-- ============================================================ -->
+        <!-- MODULE 1: TICKERS -->
+        <!-- ============================================================ -->
+        <tr>
+          <td style="background-color:#201747;padding:32px 40px 28px 40px;">
+
+            <!-- Section label -->
+            <table width="100%" cellpadding="0" cellspacing="0" border="0" style="margin-bottom:18px;">
+              <tr>
+                <td style="border-left:3px solid #00A2C7;padding-left:12px;">
+                  <p class="font-body" style="margin:0 0 2px 0;font-family:'TT Norms Pro','TT Norms',Arial,sans-serif;font-size:10px;font-weight:700;letter-spacing:3px;color:#00A2C7;text-transform:uppercase;">Live Crypto Prices</p>
+                  <p class="module-headline font-display" style="margin:0;font-family:'Larsseit','TT Norms Pro','Arial Black',Arial,sans-serif;font-size:20px;font-weight:900;color:#F9F6EE;">This week's market at a glance.</p>
+                </td>
+              </tr>
+            </table>
+
+            <p class="font-body" style="margin:0 0 14px 0;font-family:'TT Norms Pro','TT Norms',Arial,sans-serif;font-size:11px;color:#AB989D;font-style:italic;">Prices are approximate and reflect conditions at time of publication. Data sourced from CoinGecko.</p>
+
+            <!-- Ticker table -->
+            <table class="ticker-table" width="100%" cellpadding="0" cellspacing="0" border="0" style="border-collapse:collapse;border-radius:8px;overflow:hidden;">
+
+              <!-- Header -->
+              <tr style="background-color:#2d1f66;">
+                <td style="padding:10px 14px;font-family:'TT Norms Pro','TT Norms',Arial,sans-serif;font-size:10px;font-weight:700;color:#AB989D;text-transform:uppercase;letter-spacing:1.5px;">Asset</td>
+                <td style="padding:10px 14px;font-family:'TT Norms Pro','TT Norms',Arial,sans-serif;font-size:10px;font-weight:700;color:#AB989D;text-transform:uppercase;letter-spacing:1.5px;" align="right">Price</td>
+                <td style="padding:10px 14px;font-family:'TT Norms Pro','TT Norms',Arial,sans-serif;font-size:10px;font-weight:700;color:#AB989D;text-transform:uppercase;letter-spacing:1.5px;" align="right">24h</td>
+                <td style="padding:10px 14px;font-family:'TT Norms Pro','TT Norms',Arial,sans-serif;font-size:10px;font-weight:700;color:#AB989D;text-transform:uppercase;letter-spacing:1.5px;" align="right">7d</td>
+              </tr>
+
+              <!-- BTC — down -->
+              <tr style="border-bottom:1px solid #2d1f66;">
+                <td style="padding:14px 14px;font-family:'TT Norms Pro','TT Norms',Arial,sans-serif;background-color:#271a5c;">
+                  <span style="font-family:'Larsseit','TT Norms Pro','Arial Black',Arial,sans-serif;font-size:14px;font-weight:900;color:#F9F6EE;">BTC</span><br/>
+                  <span style="font-family:'TT Norms Pro','TT Norms',Arial,sans-serif;font-size:11px;color:#AB989D;">Bitcoin</span>
+                </td>
+                <td style="padding:14px 14px;background-color:#271a5c;font-family:'Larsseit','TT Norms Pro','Arial Black',Arial,sans-serif;font-size:15px;font-weight:900;color:#F9F6EE;" align="right">~$71,300</td>
+                <td style="padding:14px 14px;background-color:#271a5c;font-family:'TT Norms Pro','TT Norms',Arial,sans-serif;font-size:13px;font-weight:700;color:#E03E52;" align="right">&#9660; -2.1%</td>
+                <td style="padding:14px 14px;background-color:#271a5c;font-family:'TT Norms Pro','TT Norms',Arial,sans-serif;font-size:13px;font-weight:700;color:#E03E52;" align="right">&#9660; -5.8%</td>
+              </tr>
+
+              <!-- ETH — up -->
+              <tr style="border-bottom:1px solid #2d1f66;">
+                <td style="padding:14px 14px;font-family:'TT Norms Pro','TT Norms',Arial,sans-serif;background-color:#201747;">
+                  <span style="font-family:'Larsseit','TT Norms Pro','Arial Black',Arial,sans-serif;font-size:14px;font-weight:900;color:#F9F6EE;">ETH</span><br/>
+                  <span style="font-family:'TT Norms Pro','TT Norms',Arial,sans-serif;font-size:11px;color:#AB989D;">Ethereum</span>
+                </td>
+                <td style="padding:14px 14px;background-color:#201747;font-family:'Larsseit','TT Norms Pro','Arial Black',Arial,sans-serif;font-size:15px;font-weight:900;color:#F9F6EE;" align="right">~$2,180</td>
+                <td style="padding:14px 14px;background-color:#201747;font-family:'TT Norms Pro','TT Norms',Arial,sans-serif;font-size:13px;font-weight:700;color:#00A2C7;" align="right">&#9650; +1.4%</td>
+                <td style="padding:14px 14px;background-color:#201747;font-family:'TT Norms Pro','TT Norms',Arial,sans-serif;font-size:13px;font-weight:700;color:#00A2C7;" align="right">&#9650; +3.2%</td>
+              </tr>
+
+              <!-- XRP — up -->
+              <tr style="border-bottom:1px solid #2d1f66;">
+                <td style="padding:14px 14px;font-family:'TT Norms Pro','TT Norms',Arial,sans-serif;background-color:#271a5c;">
+                  <span style="font-family:'Larsseit','TT Norms Pro','Arial Black',Arial,sans-serif;font-size:14px;font-weight:900;color:#F9F6EE;">XRP</span><br/>
+                  <span style="font-family:'TT Norms Pro','TT Norms',Arial,sans-serif;font-size:11px;color:#AB989D;">XRP</span>
+                </td>
+                <td style="padding:14px 14px;background-color:#271a5c;font-family:'Larsseit','TT Norms Pro','Arial Black',Arial,sans-serif;font-size:15px;font-weight:900;color:#F9F6EE;" align="right">~$2.38</td>
+                <td style="padding:14px 14px;background-color:#271a5c;font-family:'TT Norms Pro','TT Norms',Arial,sans-serif;font-size:13px;font-weight:700;color:#00A2C7;" align="right">&#9650; +0.9%</td>
+                <td style="padding:14px 14px;background-color:#271a5c;font-family:'TT Norms Pro','TT Norms',Arial,sans-serif;font-size:13px;font-weight:700;color:#00A2C7;" align="right">&#9650; +2.1%</td>
+              </tr>
+
+              <!-- SOL — down -->
+              <tr style="border-bottom:1px solid #2d1f66;">
+                <td style="padding:14px 14px;font-family:'TT Norms Pro','TT Norms',Arial,sans-serif;background-color:#201747;">
+                  <span style="font-family:'Larsseit','TT Norms Pro','Arial Black',Arial,sans-serif;font-size:14px;font-weight:900;color:#F9F6EE;">SOL</span><br/>
+                  <span style="font-family:'TT Norms Pro','TT Norms',Arial,sans-serif;font-size:11px;color:#AB989D;">Solana</span>
+                </td>
+                <td style="padding:14px 14px;background-color:#201747;font-family:'Larsseit','TT Norms Pro','Arial Black',Arial,sans-serif;font-size:15px;font-weight:900;color:#F9F6EE;" align="right">~$128</td>
+                <td style="padding:14px 14px;background-color:#201747;font-family:'TT Norms Pro','TT Norms',Arial,sans-serif;font-size:13px;font-weight:700;color:#E03E52;" align="right">&#9660; -1.7%</td>
+                <td style="padding:14px 14px;background-color:#201747;font-family:'TT Norms Pro','TT Norms',Arial,sans-serif;font-size:13px;font-weight:700;color:#E03E52;" align="right">&#9660; -3.5%</td>
+              </tr>
+
+              <!-- BNB — down -->
+              <tr>
+                <td style="padding:14px 14px;font-family:'TT Norms Pro','TT Norms',Arial,sans-serif;background-color:#271a5c;">
+                  <span style="font-family:'Larsseit','TT Norms Pro','Arial Black',Arial,sans-serif;font-size:14px;font-weight:900;color:#F9F6EE;">BNB</span><br/>
+                  <span style="font-family:'TT Norms Pro','TT Norms',Arial,sans-serif;font-size:11px;color:#AB989D;">BNB</span>
+                </td>
+                <td style="padding:14px 14px;background-color:#271a5c;font-family:'Larsseit','TT Norms Pro','Arial Black',Arial,sans-serif;font-size:15px;font-weight:900;color:#F9F6EE;" align="right">~$582</td>
+                <td style="padding:14px 14px;background-color:#271a5c;font-family:'TT Norms Pro','TT Norms',Arial,sans-serif;font-size:13px;font-weight:700;color:#E03E52;" align="right">&#9660; -0.8%</td>
+                <td style="padding:14px 14px;background-color:#271a5c;font-family:'TT Norms Pro','TT Norms',Arial,sans-serif;font-size:13px;font-weight:700;color:#E03E52;" align="right">&#9660; -1.2%</td>
+              </tr>
+            </table>
+
+            <p class="font-body" style="margin:10px 0 0 0;font-family:'TT Norms Pro','TT Norms',Arial,sans-serif;font-size:11px;color:#53565A;">&#9650; = gain &nbsp;&#9660; = decline. Indicative prices only. Crypto markets trade 24/7 and prices change at any time.</p>
+          </td>
+        </tr>
+
+        <!-- Full-bleed divider -->
+        <tr><td style="background-color:#330072;height:2px;font-size:0;line-height:0;">&nbsp;</td></tr>
+
+        <!-- ============================================================ -->
+        <!-- MODULE 2: THIS WEEK IN CRYPTO -->
+        <!-- ============================================================ -->
+        <tr>
+          <td style="background-color:#201747;padding:32px 40px;">
+
+            <table width="100%" cellpadding="0" cellspacing="0" border="0" style="margin-bottom:20px;">
+              <tr>
+                <td style="border-left:3px solid #00A2C7;padding-left:12px;">
+                  <p class="font-body" style="margin:0 0 2px 0;font-family:'TT Norms Pro','TT Norms',Arial,sans-serif;font-size:10px;font-weight:700;letter-spacing:3px;color:#00A2C7;text-transform:uppercase;">This Week in Crypto</p>
+                  <p class="module-headline font-display" style="margin:0;font-family:'Larsseit','TT Norms Pro','Arial Black',Arial,sans-serif;font-size:22px;font-weight:900;line-height:28px;color:#F9F6EE;">Washington finally said the quiet part out loud. And crypto noticed.</p>
+                </td>
+              </tr>
+            </table>
+
+            <p class="font-body" style="margin:0 0 16px 0;font-family:'TT Norms Pro','TT Norms',Arial,sans-serif;font-size:15px;line-height:25px;color:#F9F6EE;">For years, the single biggest headache in crypto hasn't been price volatility or security—it's been not knowing which government agency gets to decide the rules. That changed this week.</p>
+
+            <p class="font-body" style="margin:0 0 16px 0;font-family:'TT Norms Pro','TT Norms',Arial,sans-serif;font-size:15px;line-height:25px;color:#F9F6EE;">On March 17, the SEC and CFTC issued landmark joint guidance clarifying which crypto assets are securities and which are commodities. SEC Chairman Paul Atkins was direct: most crypto assets don't qualify as securities under current law. The CFTC concurred. In the same week, the two agencies announced a formal Memorandum of Understanding to coordinate oversight going forward.</p>
+
+            <p class="font-body" style="margin:0 0 16px 0;font-family:'TT Norms Pro','TT Norms',Arial,sans-serif;font-size:15px;line-height:25px;color:#F9F6EE;">This is a significant development. The long-running ambiguity over jurisdiction—is BTC a commodity? Is ETH a security?—has chilled institutional participation and frustrated builders for years. Joint guidance doesn't replace legislation, but it signals a real shift: regulators are moving toward workable rules rather than enforcement-only posture.</p>
+
+            <!-- Pull quote -->
+            <table width="100%" cellpadding="0" cellspacing="0" border="0" style="margin-bottom:20px;">
+              <tr>
+                <td style="border-left:3px solid #FED880;padding:14px 20px;background-color:#2d1f66;border-radius:0 6px 6px 0;">
+                  <p class="font-body" style="margin:0;font-family:'TT Norms Pro','TT Norms',Arial,sans-serif;font-size:15px;line-height:24px;color:#F9F6EE;font-style:italic;">"For far too long, American builders, innovators, and entrepreneurs have awaited clear guidance on the status of crypto assets under the federal securities and commodity laws. With today's interpretation, the wait is over."</p>
+                  <p class="font-body" style="margin:10px 0 0 0;font-family:'TT Norms Pro','TT Norms',Arial,sans-serif;font-size:12px;color:#AB989D;">— CFTC Chairman Michael S. Selig, March 17, 2026</p>
+                </td>
+              </tr>
+            </table>
+
+            <p class="font-body" style="margin:0 0 16px 0;font-family:'TT Norms Pro','TT Norms',Arial,sans-serif;font-size:15px;line-height:25px;color:#F9F6EE;"><strong style="color:#F9F6EE;">What it means for you.</strong> If you're holding crypto for the long run, regulatory clarity is a tailwind—not a threat. Clearer rules tend to attract institutional money, improve exchange stability, and reduce the likelihood of sudden enforcement actions that can rattle markets.</p>
+
+            <p class="font-body" style="margin:0;font-family:'TT Norms Pro','TT Norms',Arial,sans-serif;font-size:15px;line-height:25px;color:#F9F6EE;">Also worth noting: Bitcoin's 20 millionth coin was mined around March 9—meaning 95.2% of all BTC that will ever exist is now in circulation. With only ~1 million coins left to be issued over the next century-plus, it's a reminder of just how unusual Bitcoin's supply model is.</p>
+          </td>
+        </tr>
+
+        <!-- Section band: POVs -->
+        <tr>
+          <td style="background-color:#FED880;padding:12px 40px;">
+            <p class="font-body" style="margin:0;font-family:'TT Norms Pro','TT Norms',Arial,sans-serif;font-size:10px;font-weight:700;letter-spacing:3px;color:#201747;text-transform:uppercase;">POVs</p>
+          </td>
+        </tr>
+
+        <!-- ============================================================ -->
+        <!-- MODULE 3: POVs -->
+        <!-- ============================================================ -->
+        <tr>
+          <td style="background-color:#201747;padding:28px 40px 32px 40px;">
+
+            <p class="font-display" style="margin:0 0 4px 0;font-family:'Larsseit','TT Norms Pro','Arial Black',Arial,sans-serif;font-size:22px;font-weight:900;color:#F9F6EE;">Perspectives worth your time.</p>
+            <p class="font-body" style="margin:0 0 24px 0;font-family:'TT Norms Pro','TT Norms',Arial,sans-serif;font-size:13px;color:#AB989D;">Op-eds, Q&amp;As, and short interviews with SoFi leaders and industry thinkers.</p>
+
+            <!-- POV 1 — Dylan Stagliani -->
+            <table width="100%" cellpadding="0" cellspacing="0" border="0" style="border-radius:8px;overflow:hidden;margin-bottom:20px;">
+              <tr>
+                <td style="background-color:#330072;padding:12px 22px;">
+                  <p class="font-body" style="margin:0;font-family:'TT Norms Pro','TT Norms',Arial,sans-serif;font-size:10px;font-weight:700;letter-spacing:2px;color:#F9F6EE;text-transform:uppercase;">SoFi Insider &nbsp;|&nbsp; Dylan Stagliani</p>
+                </td>
+              </tr>
+              <tr>
+                <td style="background-color:#2d1f66;padding:22px 22px;">
+                  <p class="font-display" style="margin:0 0 14px 0;font-family:'Larsseit','TT Norms Pro','Arial Black',Arial,sans-serif;font-size:17px;font-weight:900;line-height:24px;color:#F9F6EE;">"Regulatory clarity is the floor, not the ceiling."</p>
+                  <p class="font-body" style="margin:0 0 13px 0;font-family:'TT Norms Pro','TT Norms',Arial,sans-serif;font-size:14px;line-height:23px;color:#F9F6EE;">We've been building crypto infrastructure at SoFi for years with the understanding that the regulatory picture would eventually clear. This week, it started to. When the SEC and CFTC put out joint guidance, the industry's job description got a lot less complicated. We don't have to design around ambiguity anymore.</p>
+                  <p class="font-body" style="margin:0 0 13px 0;font-family:'TT Norms Pro','TT Norms',Arial,sans-serif;font-size:14px;line-height:23px;color:#F9F6EE;">But I want to be clear: regulatory clarity is the floor, not the ceiling. The market can now build better products on top of more solid ground. What it doesn't mean is that the risks go away. Crypto is still volatile. It still requires discipline. It still rewards patience over impulse.</p>
+                  <p class="font-body" style="margin:0;font-family:'TT Norms Pro','TT Norms',Arial,sans-serif;font-size:14px;line-height:23px;color:#F9F6EE;">The case for crypto as a long-term portfolio holding just got easier to articulate. That's meaningful.</p>
+                  <p class="font-body" style="margin:14px 0 0 0;font-family:'TT Norms Pro','TT Norms',Arial,sans-serif;font-size:12px;color:#AB989D;font-style:italic;">Dylan Stagliani is a crypto leader at SoFi. The views expressed are editorial in nature and do not constitute investment advice.</p>
+                </td>
+              </tr>
+            </table>
+
+            <!-- POV 2 — Ben Carlson -->
+            <table width="100%" cellpadding="0" cellspacing="0" border="0" style="border-radius:8px;overflow:hidden;">
+              <tr>
+                <td style="background-color:#00A2C7;padding:12px 22px;">
+                  <p class="font-body" style="margin:0;font-family:'TT Norms Pro','TT Norms',Arial,sans-serif;font-size:10px;font-weight:700;letter-spacing:2px;color:#201747;text-transform:uppercase;">Industry Voice &nbsp;|&nbsp; Ben Carlson, Ritholtz Wealth Management</p>
+                </td>
+              </tr>
+              <tr>
+                <td style="background-color:#2d1f66;padding:22px 22px;">
+                  <p class="font-display" style="margin:0 0 14px 0;font-family:'Larsseit','TT Norms Pro','Arial Black',Arial,sans-serif;font-size:17px;font-weight:900;line-height:24px;color:#F9F6EE;">Bitcoin's scarcity is a feature. Behaving like it's a feature requires work.</p>
+                  <p class="font-body" style="margin:0 0 13px 0;font-family:'TT Norms Pro','TT Norms',Arial,sans-serif;font-size:14px;line-height:23px;color:#F9F6EE;">The 20 millionth Bitcoin was mined this week, and I've already seen the takes: <em>"This is bullish!"</em> Maybe. But here's the more honest framing: scarcity is embedded into Bitcoin's design. The question is whether investors actually behave in ways consistent with a long-duration asset.</p>
+                  <p class="font-body" style="margin:0 0 13px 0;font-family:'TT Norms Pro','TT Norms',Arial,sans-serif;font-size:14px;line-height:23px;color:#F9F6EE;">The 21 million coin cap has been known since the beginning. It's not news—it's a reminder. And reminders can move markets, at least temporarily. If you believe in Bitcoin's scarcity model, your behavior should match that belief. That means sizing appropriately, holding through volatility, and not treating every milestone as a trading signal.</p>
+                  <p class="font-body" style="margin:0;font-family:'TT Norms Pro','TT Norms',Arial,sans-serif;font-size:14px;line-height:23px;color:#F9F6EE;">Long-term crypto ownership is not really about being right on the price. It's about being right on the behavior.</p>
+                  <p class="font-body" style="margin:14px 0 0 0;font-family:'TT Norms Pro','TT Norms',Arial,sans-serif;font-size:12px;color:#AB989D;font-style:italic;">Ben Carlson is a portfolio manager at Ritholtz Wealth Management and author of A Wealth of Common Sense. This is an editorial perspective and does not constitute investment advice. Views are his own.</p>
+                </td>
+              </tr>
+            </table>
+          </td>
+        </tr>
+
+        <!-- Section band: Crypto Defined -->
+        <tr>
+          <td style="background-color:#201747;padding:0;">
+            <table width="100%" cellpadding="0" cellspacing="0" border="0">
+              <tr>
+                <td style="background-color:#330072;height:2px;font-size:0;line-height:0;">&nbsp;</td>
+              </tr>
+            </table>
+          </td>
+        </tr>
+        <tr>
+          <td style="background-color:#201747;padding:12px 40px;">
+            <p class="font-body" style="margin:0;font-family:'TT Norms Pro','TT Norms',Arial,sans-serif;font-size:10px;font-weight:700;letter-spacing:3px;color:#00A2C7;text-transform:uppercase;">Crypto Defined</p>
+          </td>
+        </tr>
+
+        <!-- ============================================================ -->
+        <!-- MODULE 4: CRYPTO DEFINED -->
+        <!-- ============================================================ -->
+        <tr>
+          <td style="background-color:#201747;padding:4px 40px 32px 40px;">
+
+            <p class="font-display" style="margin:0 0 20px 0;font-family:'Larsseit','TT Norms Pro','Arial Black',Arial,sans-serif;font-size:22px;font-weight:900;color:#F9F6EE;">Staking, explained simply.</p>
+
+            <!-- Definition card -->
+            <table width="100%" cellpadding="0" cellspacing="0" border="0" style="background-color:#330072;border-radius:8px;margin-bottom:20px;">
+              <tr>
+                <td style="padding:24px 26px 20px 26px;">
+                  <p class="font-body" style="margin:0 0 8px 0;font-family:'TT Norms Pro','TT Norms',Arial,sans-serif;font-size:10px;font-weight:700;letter-spacing:3px;color:#FED880;text-transform:uppercase;">Term of the Week</p>
+                  <p class="font-display" style="margin:0;font-family:'Larsseit','TT Norms Pro','Arial Black',Arial,sans-serif;font-size:34px;font-weight:900;color:#F9F6EE;letter-spacing:-0.5px;">Staking</p>
+                  <p class="font-body" style="margin:8px 0 0 0;font-family:'TT Norms Pro','TT Norms',Arial,sans-serif;font-size:13px;line-height:20px;color:#AB989D;font-style:italic;">/ˈsteɪk.ɪŋ/ &nbsp;(noun) — locking up crypto to earn rewards while supporting a blockchain network.</p>
+                </td>
+              </tr>
+            </table>
+
+            <p class="font-body" style="margin:0 0 16px 0;font-family:'TT Norms Pro','TT Norms',Arial,sans-serif;font-size:15px;line-height:25px;color:#F9F6EE;">Staking is the act of locking up a crypto asset to help validate transactions on a blockchain network—and earning rewards in return. Think of it like a certificate of deposit, but for crypto. You commit your holdings for a period of time, and the network compensates you for contributing to its operation.</p>
+
+            <p class="font-body" style="margin:0 0 16px 0;font-family:'TT Norms Pro','TT Norms',Arial,sans-serif;font-size:15px;line-height:25px;color:#F9F6EE;">It works on blockchains that use "proof of stake"—like Ethereum. Instead of burning massive energy to solve math problems, proof-of-stake networks ask validators to put up crypto as collateral. Validators who follow the rules earn rewards; those who try to cheat lose their stake.</p>
+
+            <p class="font-body" style="margin:0 0 16px 0;font-family:'TT Norms Pro','TT Norms',Arial,sans-serif;font-size:15px;line-height:25px;color:#F9F6EE;"><strong style="color:#00A2C7;">Why it's in the news.</strong> BlackRock launched its iShares Staked Ethereum Trust (ETHB) on March 12—the first U.S. spot Ethereum ETF that passes staking rewards directly to investors. ETHB stakes 70–95% of its ETH and distributes roughly 82% of gross staking rewards (~3.1% annually) back to holders each month.<sup style="color:#AB989D;">1</sup></p>
+
+            <!-- Quick context -->
+            <table width="100%" cellpadding="0" cellspacing="0" border="0" style="background-color:#2d1f66;border-radius:8px;border-left:3px solid #00A2C7;">
+              <tr>
+                <td style="padding:18px 20px;">
+                  <p class="font-body" style="margin:0 0 12px 0;font-family:'TT Norms Pro','TT Norms',Arial,sans-serif;font-size:10px;font-weight:700;color:#00A2C7;text-transform:uppercase;letter-spacing:2px;">Quick context</p>
+                  <p class="font-body" style="margin:0 0 8px 0;font-family:'TT Norms Pro','TT Norms',Arial,sans-serif;font-size:13px;line-height:21px;color:#F9F6EE;"><strong style="color:#F9F6EE;">Validator:</strong> <span style="color:#AB989D;">A participant who confirms transactions on a proof-of-stake blockchain.</span></p>
+                  <p class="font-body" style="margin:0 0 8px 0;font-family:'TT Norms Pro','TT Norms',Arial,sans-serif;font-size:13px;line-height:21px;color:#F9F6EE;"><strong style="color:#F9F6EE;">Staking rewards:</strong> <span style="color:#AB989D;">Yield earned for participating in network validation—paid in the native coin.</span></p>
+                  <p class="font-body" style="margin:0;font-family:'TT Norms Pro','TT Norms',Arial,sans-serif;font-size:13px;line-height:21px;color:#F9F6EE;"><strong style="color:#F9F6EE;">Lock-up period:</strong> <span style="color:#AB989D;">Time your crypto is committed and can't be moved. Varies by network and platform.</span></p>
+                </td>
+              </tr>
+            </table>
+
+            <p class="font-body" style="margin:12px 0 0 0;font-family:'TT Norms Pro','TT Norms',Arial,sans-serif;font-size:11px;line-height:17px;color:#53565A;"><sup>1</sup>Source: Fintech Weekly, March 12, 2026. Staking rewards are variable and not guaranteed. ETHB is issued by BlackRock and is not affiliated with SoFi.</p>
+          </td>
+        </tr>
+
+        <!-- Section band: Number of the Day -->
+        <tr>
+          <td style="background-color:#00A2C7;padding:12px 40px;">
+            <p class="font-body" style="margin:0;font-family:'TT Norms Pro','TT Norms',Arial,sans-serif;font-size:10px;font-weight:700;letter-spacing:3px;color:#201747;text-transform:uppercase;">Number of the Day</p>
+          </td>
+        </tr>
+
+        <!-- ============================================================ -->
+        <!-- MODULE 5: NUMBER OF THE DAY -->
+        <!-- ============================================================ -->
+        <tr>
+          <td style="background-color:#201747;padding:28px 40px 32px 40px;">
+
+            <!-- Big number card -->
+            <table width="100%" cellpadding="0" cellspacing="0" border="0" style="background-color:#330072;border-radius:8px;margin-bottom:24px;overflow:hidden;">
+              <tr>
+                <td style="padding:36px 32px 32px 32px;" align="center">
+                  <p class="big-number font-display" style="margin:0;font-family:'Larsseit','TT Norms Pro','Arial Black',Arial,sans-serif;font-size:72px;font-weight:900;color:#FED880;letter-spacing:-3px;line-height:1;">95.2%</p>
+                  <p class="font-body" style="margin:12px 0 0 0;font-family:'TT Norms Pro','TT Norms',Arial,sans-serif;font-size:16px;color:#F9F6EE;font-weight:700;line-height:24px;">of all Bitcoin that will ever exist is now mined.</p>
+                  <p class="font-body" style="margin:8px 0 0 0;font-family:'TT Norms Pro','TT Norms',Arial,sans-serif;font-size:12px;color:#AB989D;">Source: Multiple crypto data providers, March 9–11, 2026.</p>
+                </td>
+              </tr>
+            </table>
+
+            <p class="font-body" style="margin:0 0 16px 0;font-family:'TT Norms Pro','TT Norms',Arial,sans-serif;font-size:15px;line-height:25px;color:#F9F6EE;">On approximately March 9, the Bitcoin network mined its 20 millionth coin. Out of a permanent maximum supply of 21 million BTC, fewer than 1 million coins remain—and they won't all be mined for another 114-plus years, thanks to Bitcoin's "halving" mechanism that slows issuance every four years.</p>
+
+            <p class="font-body" style="margin:0 0 16px 0;font-family:'TT Norms Pro','TT Norms',Arial,sans-serif;font-size:15px;line-height:25px;color:#F9F6EE;">Bitcoin's supply is fixed by code, not governed by a central bank or boardroom. The remaining ~1 million BTC will be released over a diminishing schedule, with the next halving projected for 2028.</p>
+
+            <p class="font-body" style="margin:0;font-family:'TT Norms Pro','TT Norms',Arial,sans-serif;font-size:15px;line-height:25px;color:#F9F6EE;">For long-term holders, this is a structural reminder—not a price prediction. Crypto can swing sharply in either direction, and BTC's dip this week reflects that. But it reinforces why many investors treat Bitcoin as a distinct asset: a hard cap, no ability to inflate away, and a supply curve that rewards patience.</p>
+          </td>
+        </tr>
+
+        <!-- Section band: Crypto Toolkit -->
+        <tr>
+          <td style="background-color:#FED880;padding:12px 40px;">
+            <p class="font-body" style="margin:0;font-family:'TT Norms Pro','TT Norms',Arial,sans-serif;font-size:10px;font-weight:700;letter-spacing:3px;color:#201747;text-transform:uppercase;">Crypto Toolkit</p>
+          </td>
+        </tr>
+
+        <!-- ============================================================ -->
+        <!-- MODULE 6: CRYPTO TOOLKIT -->
+        <!-- ============================================================ -->
+        <tr>
+          <td style="background-color:#201747;padding:28px 40px 32px 40px;">
+
+            <p class="font-display" style="margin:0 0 5px 0;font-family:'Larsseit','TT Norms Pro','Arial Black',Arial,sans-serif;font-size:22px;font-weight:900;color:#F9F6EE;line-height:28px;">Tax day is coming. Here's what crypto holders need to know now.</p>
+            <p class="font-body" style="margin:0 0 26px 0;font-family:'TT Norms Pro','TT Norms',Arial,sans-serif;font-size:13px;color:#AB989D;font-style:italic;">Educational information only — not tax or legal advice. Consult a qualified tax professional for your specific situation.</p>
+
+            <!-- Tip 1 -->
+            <table width="100%" cellpadding="0" cellspacing="0" border="0" style="margin-bottom:20px;">
+              <tr>
+                <td width="44" valign="top">
+                  <div style="width:32px;height:32px;background-color:#00A2C7;border-radius:50%;text-align:center;vertical-align:middle;line-height:32px;">
+                    <span style="font-family:'Larsseit','TT Norms Pro','Arial Black',Arial,sans-serif;font-size:14px;font-weight:900;color:#201747;">1</span>
+                  </div>
+                </td>
+                <td style="padding-left:10px;">
+                  <p class="font-display" style="margin:0 0 5px 0;font-family:'Larsseit','TT Norms Pro','Arial Black',Arial,sans-serif;font-size:15px;font-weight:900;color:#F9F6EE;">Every crypto transaction is a potential taxable event.</p>
+                  <p class="font-body" style="margin:0;font-family:'TT Norms Pro','TT Norms',Arial,sans-serif;font-size:14px;line-height:22px;color:#AB989D;">The IRS treats cryptocurrency as property. Buying, selling, or exchanging crypto—even swapping BTC for ETH—may trigger a capital gain or loss. Keep records of every transaction: date, amount, and fair market value at the time.</p>
+                </td>
+              </tr>
+            </table>
+
+            <!-- Tip 2 -->
+            <table width="100%" cellpadding="0" cellspacing="0" border="0" style="margin-bottom:20px;">
+              <tr>
+                <td width="44" valign="top">
+                  <div style="width:32px;height:32px;background-color:#00A2C7;border-radius:50%;text-align:center;vertical-align:middle;line-height:32px;">
+                    <span style="font-family:'Larsseit','TT Norms Pro','Arial Black',Arial,sans-serif;font-size:14px;font-weight:900;color:#201747;">2</span>
+                  </div>
+                </td>
+                <td style="padding-left:10px;">
+                  <p class="font-display" style="margin:0 0 5px 0;font-family:'Larsseit','TT Norms Pro','Arial Black',Arial,sans-serif;font-size:15px;font-weight:900;color:#F9F6EE;">Short-term vs. long-term gains are taxed differently.</p>
+                  <p class="font-body" style="margin:0;font-family:'TT Norms Pro','TT Norms',Arial,sans-serif;font-size:14px;line-height:22px;color:#AB989D;">Hold for more than a year and any gain may qualify for lower long-term capital gains rates. Hold for less, and you'll pay at your ordinary income rate. The holding period matters.</p>
+                </td>
+              </tr>
+            </table>
+
+            <!-- Tip 3 -->
+            <table width="100%" cellpadding="0" cellspacing="0" border="0" style="margin-bottom:20px;">
+              <tr>
+                <td width="44" valign="top">
+                  <div style="width:32px;height:32px;background-color:#00A2C7;border-radius:50%;text-align:center;vertical-align:middle;line-height:32px;">
+                    <span style="font-family:'Larsseit','TT Norms Pro','Arial Black',Arial,sans-serif;font-size:14px;font-weight:900;color:#201747;">3</span>
+                  </div>
+                </td>
+                <td style="padding-left:10px;">
+                  <p class="font-display" style="margin:0 0 5px 0;font-family:'Larsseit','TT Norms Pro','Arial Black',Arial,sans-serif;font-size:15px;font-weight:900;color:#F9F6EE;">Losses can offset gains — and that's actually useful.</p>
+                  <p class="font-body" style="margin:0;font-family:'TT Norms Pro','TT Norms',Arial,sans-serif;font-size:14px;line-height:22px;color:#AB989D;">Realized losses from crypto positions can offset taxable gains elsewhere (tax-loss harvesting). Note: "wash sale" rules currently do not apply to crypto under IRS guidance, though this could change with new legislation.</p>
+                </td>
+              </tr>
+            </table>
+
+            <!-- Tip 4 -->
+            <table width="100%" cellpadding="0" cellspacing="0" border="0">
+              <tr>
+                <td width="44" valign="top">
+                  <div style="width:32px;height:32px;background-color:#00A2C7;border-radius:50%;text-align:center;vertical-align:middle;line-height:32px;">
+                    <span style="font-family:'Larsseit','TT Norms Pro','Arial Black',Arial,sans-serif;font-size:14px;font-weight:900;color:#201747;">4</span>
+                  </div>
+                </td>
+                <td style="padding-left:10px;">
+                  <p class="font-display" style="margin:0 0 5px 0;font-family:'Larsseit','TT Norms Pro','Arial Black',Arial,sans-serif;font-size:15px;font-weight:900;color:#F9F6EE;">Staking rewards and airdrops may be taxable as income.</p>
+                  <p class="font-body" style="margin:0;font-family:'TT Norms Pro','TT Norms',Arial,sans-serif;font-size:14px;line-height:22px;color:#AB989D;">The IRS has indicated staking rewards are likely taxable as ordinary income in the year you receive them. If you received staking rewards or airdrops in 2025, consult a qualified tax professional about how to report them.</p>
+                </td>
+              </tr>
+            </table>
+          </td>
+        </tr>
+
+        <!-- ============================================================ -->
+        <!-- CTA MODULE -->
+        <!-- ============================================================ -->
+        <tr>
+          <td style="background-color:#330072;padding:0;">
+            <table width="100%" cellpadding="0" cellspacing="0" border="0">
+              <tr><td style="background-color:#00A2C7;height:3px;font-size:0;line-height:0;">&nbsp;</td></tr>
+            </table>
+            <table width="100%" cellpadding="0" cellspacing="0" border="0">
+              <tr>
+                <td style="padding:36px 40px 40px 40px;" align="center">
+                  <p class="font-body" style="margin:0 0 8px 0;font-family:'TT Norms Pro','TT Norms',Arial,sans-serif;font-size:10px;font-weight:700;letter-spacing:3px;color:#00A2C7;text-transform:uppercase;">Own the future, responsibly.</p>
+                  <p class="font-display" style="margin:0 0 14px 0;font-family:'Larsseit','TT Norms Pro','Arial Black',Arial,sans-serif;font-size:26px;font-weight:900;color:#F9F6EE;line-height:32px;">Crypto belongs in your financial picture.</p>
+                  <p class="font-body" style="margin:0 0 26px 0;font-family:'TT Norms Pro','TT Norms',Arial,sans-serif;font-size:14px;line-height:22px;color:#AB989D;">SoFi lets you buy, sell, and hold crypto right alongside your savings, investments, and financial planning tools — all in one place.</p>
+                  <table cellpadding="0" cellspacing="0" border="0">
+                    <tr>
+                      <td style="background-color:#00A2C7;border-radius:6px;padding:15px 40px;">
+                        <a href="https://www.sofi.com/crypto" style="font-family:'Larsseit','TT Norms Pro','Arial Black',Arial,sans-serif;font-size:15px;font-weight:900;color:#201747;text-decoration:none;display:block;letter-spacing:0.3px;">Explore crypto at SoFi</a>
+                      </td>
+                    </tr>
+                  </table>
+                </td>
+              </tr>
+            </table>
+          </td>
+        </tr>
+
+        <!-- ============================================================ -->
+        <!-- DISCLOSURES -->
+        <!-- ============================================================ -->
+        <tr>
+          <td style="background-color:#141130;padding:26px 40px 32px 40px;">
+
+            <!-- FDIC box -->
+            <table width="100%" cellpadding="0" cellspacing="0" border="0" style="border:1px solid #330072;border-radius:4px;margin-bottom:18px;">
+              <tr>
+                <td style="padding:13px 16px;" align="center">
+                  <p class="font-body" style="margin:0;font-family:'TT Norms Pro','TT Norms',Arial,sans-serif;font-size:10px;font-weight:700;color:#AB989D;text-transform:uppercase;letter-spacing:0.5px;line-height:18px;">CRYPTOCURRENCY AND OTHER DIGITAL ASSETS ARE NOT FDIC INSURED &nbsp;|&nbsp; ARE NOT BANK GUARANTEED &nbsp;|&nbsp; MAY LOSE VALUE</p>
+                </td>
+              </tr>
+            </table>
+
+            <p class="font-body" style="margin:0 0 10px 0;font-family:'TT Norms Pro','TT Norms',Arial,sans-serif;font-size:11px;line-height:17px;color:#53565A;">SoFi Crypto Full Disclosure (CRY.100.0): Crypto assets are offered by SoFi Bank, N.A. SoFi Bank, N.A. is not a broker-dealer. Crypto assets are highly speculative, involve a high degree of risk, are not appropriate for all investors, and are not covered by FDIC or any other form of deposit insurance. The value of crypto assets may fluctuate significantly and could result in the total loss of the amount invested. This newsletter is for educational and informational purposes only and does not constitute investment advice, a recommendation, or a solicitation to buy or sell any crypto asset. Past performance is not indicative of future results.</p>
+
+            <p class="font-body" style="margin:0 0 10px 0;font-family:'TT Norms Pro','TT Norms',Arial,sans-serif;font-size:11px;line-height:17px;color:#53565A;">Crypto Toolkit content is provided for educational purposes only and is not tax, legal, or investment advice. Consult a qualified tax professional for guidance specific to your situation.</p>
+
+            <p class="font-body" style="margin:0 0 10px 0;font-family:'TT Norms Pro','TT Norms',Arial,sans-serif;font-size:11px;line-height:17px;color:#53565A;">References to BlackRock iShares Staked Ethereum Trust (ETHB) are for informational context only and do not constitute an endorsement or recommendation. SoFi is not affiliated with BlackRock or any third-party ETF issuer mentioned herein. Perspectives attributed to Ben Carlson represent his editorial views only and do not constitute investment advice or reflect the views of SoFi or Ritholtz Wealth Management. Editorial content attributed to Dylan Stagliani is for educational purposes only and does not constitute investment advice.</p>
+
+            <p class="font-body" style="margin:0 0 18px 0;font-family:'TT Norms Pro','TT Norms',Arial,sans-serif;font-size:11px;line-height:17px;color:#53565A;">Market data approximate, sourced from CoinGecko and other third-party providers, subject to change. SEC/CFTC guidance sourced from SEC.gov, March 17, 2026. Bitcoin supply milestone sourced from publicly available market data, March 2026. &copy; 2026 Social Finance, Inc. All rights reserved. SoFi&reg;, SoFi Invest&reg;. SoFi Bank, N.A., NMLS #696891. Equal Housing Lender.</p>
+
+            <table width="100%" cellpadding="0" cellspacing="0" border="0">
+              <tr>
+                <td align="center">
+                  <a href="https://www.sofi.com/unsubscribe" style="font-family:'TT Norms Pro','TT Norms',Arial,sans-serif;font-size:11px;color:#53565A;text-decoration:underline;">Unsubscribe</a>
+                  &nbsp;&nbsp;|&nbsp;&nbsp;
+                  <a href="https://www.sofi.com/privacy" style="font-family:'TT Norms Pro','TT Norms',Arial,sans-serif;font-size:11px;color:#53565A;text-decoration:underline;">Privacy Policy</a>
+                  &nbsp;&nbsp;|&nbsp;&nbsp;
+                  <a href="https://www.sofi.com" style="font-family:'TT Norms Pro','TT Norms',Arial,sans-serif;font-size:11px;color:#53565A;text-decoration:underline;">SoFi.com</a>
+                </td>
+              </tr>
+            </table>
+
+          </td>
+        </tr>
+
+      </table>
+    </td>
+  </tr>
+</table>
+
+</body>
+</html>
